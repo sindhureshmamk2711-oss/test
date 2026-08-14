@@ -353,6 +353,7 @@ CREATE TABLE #tmp_target_update_log
         wh_id                 NVARCHAR(30) COLLATE DATABASE_DEFAULT NOT NULL,
         order_number          NVARCHAR(30) COLLATE DATABASE_DEFAULT NULL
 	);
+	--sindhu changes
 
 	CREATE TABLE #tmp_missing_order
 	(
